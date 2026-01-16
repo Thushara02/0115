@@ -1,0 +1,41 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth; 
+}
+
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #333;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li a {
+  color: rgb(255, 255, 255);
+  padding: 15px 25px;
+  display: block;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  background: orange; 
+}
+
+.section {
+  height: 100vh;
+  padding-top: 80px;
+  font-size: 40px;
+  text-align: center;
+}

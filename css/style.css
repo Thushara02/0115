@@ -1,0 +1,59 @@
+body {
+  margin: 0;
+}
+
+header, main, footer {
+  width: 100%!important
+}
+
+/* HEADER */
+.header {
+  height: 80px;
+}
+
+/* left box */
+.h-left {
+  width: 50vw;          /* ⭐ viewport width */
+  height: 80px;
+  float: left;
+  background: purple;
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* right box */
+.h-right {
+  width: 50vw;          /* ⭐ viewport width */
+  height: 80px;
+  float: left;          /* ⭐ right float කරන්නත් පුළුවන් */
+  background: navy;
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* MAIN */
+.main {
+  height: 200px;
+  background: green;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+/* FOOTER */
+.footer {
+  height: 80px;
+  background: crimson;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
